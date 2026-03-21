@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-_g%^^@5lw33+%%+o7%+9=92hw9o)s1m*q!$w@#7&fcmj8^4_@@'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+AALLOWED_HOSTS = ['mhyy.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition
